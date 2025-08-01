@@ -1,0 +1,375 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.first{
+    width: 100%;
+    height:100vh;
+    background:linear-gradient(rgba(0, 0, 0, 0.377), rgba(0, 0, 0, 0.555)), url(./pexels-garvin-st-villier-719266-3972753\ \(1\).jpg);
+    background-size: cover;
+}
+nav{
+width: 100%;
+display: flex;
+align-items:space-around;
+position: fixed;
+
+}
+.log{
+    width: 100px;
+    cursor: pointer;
+}
+ul{
+  width: 100%;
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    justify-content: center;
+ position: relative;
+ top: 50px;
+ left: 600px;
+ font-size: large;
+}
+ul li a{
+    text-decoration: none;
+    color: rgb(247, 248, 248);
+    font-size: 20px;
+    text-transform: uppercase;
+    
+}
+ul li a:hover{
+    color: red;
+}
+.content{
+    width: 100%;
+    position: absolute;
+    top: 40%;
+    text-align: center;
+}
+.content h1{
+    color: rgb(250, 252, 252);
+    margin: 10px;
+    font-size: 35px;
+}
+.content p{
+    color: rgb(253, 253, 252);
+    margin: 30px;
+    font-size: 20px;
+
+}
+.content button{
+    width: 200px;
+    padding: 15px 0px;
+    border-radius: 25px;
+    background-color: transparent;
+    color: rgb(243, 243, 236);
+}
+.content button:hover{
+   background-color:  red;
+   outline: none;
+   border: none;
+}
+.second{
+    width: 100%;
+    height: 100vh;
+      background:linear-gradient(rgba(0, 0, 0, 0.637), rgba(0, 0, 0, 0.555)), url(./pexels-mikebirdy-170813\ \(1\).jpg);
+
+    background-size: cover;
+     display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  gap: 20px;
+}
+.card1{
+  width: 300px;
+  height: 400px;
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.288),rgba(0, 0, 0, 0.342)), url(./Без\ названия.jfif);
+  background-size: cover;
+  background-position: center;
+  border-radius: 5px;
+}
+.card-main{
+  width: 100%;
+  height: 75%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 70px;
+}
+.card-main h1{
+  font-size: 25px;
+  margin: 10px;
+  color: rgb(243, 243, 236);
+  text-transform: uppercase;
+
+}
+.card-main p{
+  font-size: 20px;
+  color: rgb(243, 243, 236);
+  text-align: center;
+  margin: 10px;
+  display: none;
+}
+.card1:hover .card-main h1{
+  display: none;
+
+}
+.card1:hover .card-main p{
+  display: block;
+}
+.card1:hover{
+  background: linear-gradient(rgba(0, 0, 0, 0.288),rgba(0, 0, 0, 0.342)), url(./i\ \(2\).webp);
+  background-size: cover;
+  background-position: center;
+}
+.card-footer{
+  width: 100%;
+  height: 25%;
+  border: 1px solid green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-footer button{
+  width: 100px;
+  padding: 10px 0px;
+  border-radius: 25px;
+  background-color: transparent;
+  color: rgb(243, 243, 236);
+  margin: 10px;
+}
+.card-footer button:hover{
+   background-color:  red;
+   outline: none;
+   border: none;
+   border-bottom-left-radius: 0px;
+   transition: all .5s;
+}
+.card2{
+  width: 300px;
+  height: 400px;
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.288),rgba(0, 0, 0, 0.342)), url(./i\ \(3\).webp);
+  background-size: cover;
+  background-position: center;
+  border-radius: 5px;
+}
+.card-main{
+  width: 100%;
+  height: 75%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: top: 70px;
+}
+.card-main h1{
+  font-size: 25px;
+  margin: 10px;
+  color: rgb(243, 243, 236);
+  text-transform: uppercase;
+
+}
+.card-main p{
+  font-size: 20px;
+  color: rgb(243, 243, 236);
+  text-align: center;
+  margin: 10px;
+  display: none;
+}
+.card2:hover .card-main h1{
+  display: none;
+
+}
+.card2:hover .card-main p{
+  display: block;
+}
+.card2:hover{
+  background: linear-gradient(rgba(0, 0, 0, 0.288),rgba(0, 0, 0, 0.342)), url(./i\ \(4\).webp);
+  background-size: cover;
+  background-position: center;
+}
+.card-footer{
+  width: 100%;
+  height: 25%;
+  border: 1px solid green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-footer button{
+  width: 100px;
+  padding: 10px 0px;
+  border-radius: 25px;
+  background-color: transparent;
+  color: rgb(243, 243, 236);
+  margin: 10px;
+}
+.card-footer button:hover{
+   background-color:  red;
+   outline: none;
+   border: none;
+   border-bottom-left-radius: 0px;
+   transition: all .5s;
+}
+.card3{
+  width: 300px;
+  height: 400px;
+ 
+  background: linear-gradient(rgba(0, 0, 0,0.288),rgba(0, 0, 0, 0.342)), url(./i\ \(5\).webp);
+  background-size: cover;
+  background-position: center;
+  border-radius: 5px;
+}
+.card-main{
+  width: 100%;
+  height: 75%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: top: 70px;
+}
+.card-main h1{
+  font-size: 25px;
+  margin: 10px;
+  color: rgb(243, 243, 236);
+  text-transform: uppercase;
+
+}
+.card-main p{
+  font-size: 20px;
+  color: rgb(243, 243, 236);
+  text-align: center;
+  margin: 10px;
+  display: none;
+}
+.card3:hover .card-main h1{
+  display: none;
+
+}
+.card3:hover .card-main p{
+  display: block;
+}
+.card3:hover{
+  background: linear-gradient(rgba(0, 0, 0, 0.288),rgba(0, 0, 0, 0.342)), url(./i\ \(6\).webp);
+  background-size: cover;
+  background-position: center;
+}
+.card-footer{
+  width: 100%;
+  height: 25%;
+  border: 1px solid green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-footer button{
+  width: 100px;
+  padding: 10px 0px;
+  border-radius: 25px;
+  background-color: transparent;
+  color: rgb(243, 243, 236);
+  margin: 10px;
+}
+.card-footer button:hover{
+   background-color:  red;
+   outline: none;
+   border: none;
+   border-bottom-left-radius: 0px;
+   transition: all .5s;
+}
+.card4{
+  width: 300px;
+  height: 400px;
+ 
+  background: linear-gradient(rgba(0, 0, 0, 0.288),rgba(0, 0, 0, 0.342)), url(./i\ \(5\).webp);
+  background-size: cover;
+  background-position: center;
+  border-radius: 5px;
+}
+.card-main{
+  width: 100%;
+  height: 75%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: top: 70px;
+}
+.card-main h1{
+  font-size: 25px;
+  margin: 10px;
+  color: rgb(243, 243, 236);
+  text-transform: uppercase;
+
+}
+.card-main p{
+  font-size: 20px;
+  color: rgb(243, 243, 236);
+  text-align: center;
+  margin: 10px;
+  display: none;
+}
+.card4:hover .card-main h1{
+  display: none;
+
+}
+.card4:hover .card-main p{
+  display: block;
+}
+.card4:hover{
+  background: linear-gradient(rgba(0, 0, 0, 0.288),rgba(0, 0, 0, 0.342)), url(./i\ \(6\).webp);
+  background-size: cover;
+  background-position: center;
+}
+.card-footer{
+  width: 100%;
+  height: 25%;
+  border: 1px solid green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-footer button{
+  width: 100px;
+  padding: 10px 0px;
+  border-radius: 25px;
+  background-color: transparent;
+  color: rgb(243, 243, 236);
+  margin: 10px;
+}
+.card-footer button:hover{
+   background-color:  red;
+   outline: none;
+   border: none;
+   border-bottom-left-radius: 0px;
+   transition: all .5s;
+}
+@media (max-width: 480px) {
+    body {
+      background:linear-gradient(rgba(0, 0, 0, 0.377), rgba(0, 0, 0, 0.555)), url(./pexels-garvin-st-villier-719266-3972753\ \(1\).jpg);
+    background-size: cover;  
+    }
+    .second{
+      background: none;
+      flex-wrap: wrap;
+    }
+    .second .card{
+      transform: scale(0.8);
+    }
+    ul{
+      gap: 10px;
+    }
+    ul li a{
+      font-size: 10px;
+    }
+    .logo{
+      width: 100px;
+    }
+    .content{
+      top: 300px;
+    }
+}
